@@ -6,3 +6,6 @@
 - Integridad: referencias solo con fuente localizada; niveles de confianza en `referencias.html`. Sitios de fuentes bloqueados por la red → pendiente verificar links manualmente.
 - 2026-12-16: README descriptivo aplicado. Rama fusionada en `main` (fast-forward) para publicar con GitHub Pages.
 - Pendiente: activar GitHub Pages (Settings → Pages → `main`, raíz); verificar links de la bibliografía; decidir qué proyecto propio construir.
+- 2026-12-17: Proyecto 1 — disponibilidad: 1 h/semana; alcance reducido (5–6 entrevistas de 30 min, 3–4 pruebas, 1 iteración), duración estimada 20–24 semanas.
+- Rosylabs se incluye como caso secundario del portafolio.
+- Empleador: sin restricciones a proyectos paralelos (confirmado por Rosy).
